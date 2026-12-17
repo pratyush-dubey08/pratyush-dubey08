@@ -1,63 +1,49 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00FFA3,50:00D4FF,100:FFB800&height=180&section=header&text=Pratyush%20Dubey&fontSize=42&fontColor=070B12&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Full-Stack%20Builder&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Pratyush Dubey Cyber-Emerald Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:991B1B,50:DC2626,100:F43F5E&height=175&section=header&text=Pratyush%20Dubey&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=CSE%20(AI%20%2F%20ML)%20%E2%80%A2%20Software%20Development%20%E2%80%A2%20Full-Stack%20Web&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Pratyush Dubey Header"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=800&color=00FFA3&center=true&vCenter=true&width=780&height=52&lines=Training+ML+models+%40+99.18%25+accuracy;Shipping+AI+Agents+%26+RAG+pipelines;Leading+IoT+Club+%40+VIT+Bhopal+(30%2B+devs);Code+%E2%86%92+Secure+%E2%86%92+Scale+%E2%86%92+Ship" alt="Animated typing tagline"/>
-
-<br/>
-
-<a href="mailto:pratyush.dubey89@gmail.com"><img src="https://img.shields.io/badge/Email-pratyush.dubey89-070B12?style=for-the-badge&logo=gmail&logoColor=00FFA3" alt="Email"/></a>
-<a href="https://linkedin.com/in/dubeypratyush"><img src="https://img.shields.io/badge/LinkedIn-dubeypratyush-070B12?style=for-the-badge&logo=linkedin&logoColor=00D4FF" alt="LinkedIn"/></a>
-<a href="https://github.com/pratyush-dubey08/Resume/blob/main/Resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-00FFA3?style=for-the-badge&logo=readthedocs&logoColor=070B12" alt="Resume"/></a>
-<img src="https://komarev.com/ghpvc/?username=pratyush-dubey08&style=for-the-badge&color=FFB800&label=VIEWS" alt="Profile views"/>
-
-</div>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=2600&pause=800&color=DC2626&center=true&vCenter=true&width=760&height=50&lines=Hey+%F0%9F%91%8B+I%27m+Pratyush+Dubey;CSE+(AI+%26+ML)+%40+VIT+Bhopal;Python+%C2%B7+Machine+Learning+%C2%B7+Full-Stack+Web;IoT+Club+Chairperson+%C2%B7+NSS+Volunteer" alt="Typing introduction"/>
 
 <br/>
 
-<div align="center">
-
-<!-- 3-Panel Animated Cyber-HUD Telemetry Card -->
-<img src="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/assets/terminal-card.svg" width="100%" alt="Pratyush Dubey Cyber-HUD Telemetry Card"/>
+<a href="mailto:pratyush.dubey89@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+<a href="https://linkedin.com/in/dubeypratyush"><img src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/pratyush-dubey08"><img src="https://img.shields.io/badge/GitHub-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/pratyush-dubey08/Resume/blob/main/Resume.pdf"><img src="https://img.shields.io/badge/Resume-DC2626?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+<img src="https://komarev.com/ghpvc/?username=pratyush-dubey08&style=for-the-badge&color=DC2626&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/dist/pet.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/dist/pet-light.svg">
-  <img src="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/dist/pet.svg" width="100%" alt="Live GitHub Pet"/>
-</picture>
 
 ---
 
-## ⚡ Operator Profile & Live Loadout
+## 👋 About Me
 
 <table>
 <tr>
-<td width="54%" valign="top">
+<td width="55%" valign="top">
 
-### 🧬 Who I Am
+### 💡 Who I Am
 
-I'm **Pratyush Dubey**, a Computer Science **(AI & ML)** undergrad at **VIT Bhopal University** building intelligent systems at the intersection of **machine learning, cybersecurity, and full-stack engineering**.
+I'm **Pratyush Dubey**, a Computer Science **(AI & ML)** undergraduate at **VIT Bhopal University** with hands-on experience in **software development, Python, machine learning, data analysis, and web technologies**.
 
-- 🛡️ Built **Netlyze**, an ML network anomaly & threat detector hitting **99.18% accuracy**
-- 💼 **AI/ML & Software Engineering Intern** @ **MPOnline Limited, Bhopal** (ML/DL, FastAPI/Flask, SQL Server, AI agents & RAG)
-- 🚀 Shipped live production portals like **NSS Unit VIT Bhopal** & **ICBCLT 2026**
-- ⚡ **Chairperson — IoT Club, VIT Bhopal** (leading **30+ members**) & **NSS Volunteer** (**50+ drives**)
+- 💻 **AI/ML & Software Engineering Intern** at **MPOnline Limited, Bhopal**
+- 🧠 Built **Netlyze**, an ML-based network traffic analyzer achieving **99.18% accuracy**
+- 🌐 Developed & shipped full-stack web portals including **NSS Unit VIT Bhopal** and **ICBCLT 2026**
+- ⚡ **Chairperson — IoT Club, VIT Bhopal** (leading a **30+ member** team) & **NSS Volunteer** (**50+ activities**)
 
 </td>
-<td width="46%" valign="top">
+<td width="45%" valign="top">
 
-### 🕹️ System Specs
+### ⚡ Quick Snapshot
 
-| Key | Active Config |
+| | |
 |---|---|
-| 🎯 **Primary Focus** | AI/ML · AI Agents · CyberSec · Web |
-| 🧰 **Core Stack** | Python · C++ · TypeScript · React |
-| 🧠 **ML Engine** | TensorFlow · PyTorch · Scikit-learn |
-| 🌐 **API & Cloud** | FastAPI · Node.js · Firebase · SQL |
-| 🐛 **Arch Nemesis** | Packets dropping without logs |
-| ☕ **Runtime Fuel** | Chai + Late-Night Commits |
+| 🎓 **Education** | B.Tech CSE (AI & ML), VIT Bhopal |
+| 🛠️ **Core Stack** | Python · C++ · SQL · React.js |
+| 📊 **ML & Data** | Scikit-learn · TensorFlow · NumPy |
+| 🌐 **Web & APIs** | Node.js · FastAPI · Tailwind CSS |
+| 🗄️ **Databases** | Firebase · SQL Server |
+| 📍 **Location** | Varanasi / Bhopal, India |
 
 </td>
 </tr>
@@ -65,116 +51,97 @@ I'm **Pratyush Dubey**, a Computer Science **(AI & ML)** undergrad at **VIT Bhop
 
 ---
 
-## 🛠️ Tech Arsenal
+## 🛠️ Tech Stack
 
-| Domain | Stack & Tools |
+| Category | Technologies & Tools |
 |---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,mysql&theme=dark" height="32" alt="Languages"/> |
-| **AI / ML / Sec** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" height="32" alt="AI and ML"/> &nbsp; ![NumPy](https://img.shields.io/badge/NumPy-070B12?style=flat-square&logo=numpy&logoColor=00FFA3) ![RAG](https://img.shields.io/badge/RAG_%26_AI_Agents-070B12?style=flat-square&logo=openai&logoColor=FFB800) ![Wireshark](https://img.shields.io/badge/Wireshark-070B12?style=flat-square&logo=wireshark&logoColor=00D4FF) |
-| **Web & Backend** | <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,html,css,tailwind&theme=dark" height="32" alt="Web and Backend"/> |
-| **Cloud, DB & UI** | <img src="https://skillicons.dev/icons?i=firebase,git,github,vscode,vercel,figma&theme=dark" height="32" alt="Tools"/> &nbsp; ![SQL Server](https://img.shields.io/badge/SQL_Server-070B12?style=flat-square&logo=microsoftsqlserver&logoColor=FF3E6C) ![Canva](https://img.shields.io/badge/Canva-070B12?style=flat-square&logo=canva&logoColor=00D4FF) |
+| **Programming** | <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,mysql&theme=dark" height="32" alt="Programming Languages"/> |
+| **Web & APIs** | <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,html,css,tailwind&theme=dark" height="32" alt="Web and APIs"/> |
+| **AI & ML** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" height="32" alt="AI and ML"/> &nbsp; ![NumPy](https://img.shields.io/badge/NumPy-1F2937?style=flat-square&logo=numpy&logoColor=white) |
+| **Database & Tools** | <img src="https://skillicons.dev/icons?i=firebase,git,github,vscode,vercel,figma&theme=dark" height="32" alt="Databases and Tools"/> &nbsp; ![SQL Server](https://img.shields.io/badge/SQL_Server-DC2626?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1F2937?style=flat-square&logo=wireshark&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-1F2937?style=flat-square&logo=canva&logoColor=white) |
 
 ---
 
-## 🎯 Featured Missions
-
-<div align="center">
-
-<a href="https://github.com/pratyush-dubey08">
-  <img src="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/assets/netlyze-banner.svg" width="100%" alt="Netlyze ML-Based Network Traffic Analyzer"/>
-</a>
-
-</div>
-
-> **Spotlight:** **Netlyze** analyzes live packet streams for network anomalies and threat vectors using **Python, Scikit-learn, NumPy, SQL & Wireshark** — achieving **99.18% threat detection accuracy**.
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/pratyush-dubey08/NetNinja">
-    <img src="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/assets/netninja-banner.svg" width="100%" alt="NetNinja"/>
-  </a>
-  <br/>
-  <strong>NetNinja · CyberEd Platform</strong>
-  <br/>
-  <sub>Gamified cybersecurity learning platform for kids with an AI-powered chatbot.</sub>
-  <br/><br/>
-  <a href="https://github.com/pratyush-dubey08/NetNinja"><img src="https://img.shields.io/badge/Repo-NetNinja-070B12?style=flat-square&logo=github&logoColor=00FFA3" alt="NetNinja Repo"/></a>
+<td width="50%" valign="top">
+
+### 📊 Netlyze — ML Network Traffic Analyzer
+Built an ML-based solution for network traffic analysis, anomaly detection, and threat identification, achieving **99.18% accuracy** in the threat detection model.
+
+`Python` · `Scikit-learn` · `NumPy` · `SQL` · `Wireshark`
+
 </td>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/pratyush-dubey08/NSS-VIT-Website">
-    <img src="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/assets/nss-vit-banner.svg" width="100%" alt="NSS Unit VIT Bhopal Portal"/>
-  </a>
-  <br/>
-  <strong>NSS Unit Portal · VIT Bhopal</strong>
-  <br/>
-  <sub>Full-stack official portal with admin dashboard, event signups &amp; attendance tracking.</sub>
-  <br/><br/>
-  <a href="https://github.com/pratyush-dubey08/NSS-VIT-Website"><img src="https://img.shields.io/badge/Repo-NSS_Portal-070B12?style=flat-square&logo=github&logoColor=FFB800" alt="NSS Repo"/></a>
-  <a href="https://nssunitvit.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-00FFA3?style=flat-square&logo=vercel&logoColor=070B12" alt="NSS Live"/></a>
+<td width="50%" valign="top">
+
+### 🎮 NetNinja — Interactive Learning Platform
+Developed an interactive learning platform for kids featuring educational games, learning modules, and an AI-powered chatbot.
+
+`React.js` · `TypeScript` · `Firebase` · `Tailwind CSS` · `OpenAI API`
+
+<a href="https://github.com/pratyush-dubey08/NetNinja"><img src="https://img.shields.io/badge/GitHub-Repo-DC2626?style=flat-square&logo=github&logoColor=white" alt="NetNinja Repo"/></a>
+
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/pratyush-dubey08/icbclt26-main">
-    <img src="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/assets/icbclt-banner.svg" width="100%" alt="ICBCLT 2026 Website"/>
-  </a>
-  <br/>
-  <strong>ICBCLT 2026 · Conference Web App</strong>
-  <br/>
-  <sub>Responsive international conference platform for tracks, registrations &amp; paper submissions.</sub>
-  <br/><br/>
-  <a href="https://github.com/pratyush-dubey08/icbclt26-main"><img src="https://img.shields.io/badge/Repo-ICBCLT_26-070B12?style=flat-square&logo=github&logoColor=00D4FF" alt="ICBCLT Repo"/></a>
-  <a href="https://icbclt26-main.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-00D4FF?style=flat-square&logo=vercel&logoColor=070B12" alt="ICBCLT Live"/></a>
+<td width="50%" valign="top">
+
+### 🏛️ NSS Unit Website — VIT Bhopal
+Developed the complete official NSS Unit website, handling frontend, backend, database, volunteer admin portal, event registrations, and attendance tracking.
+
+`TypeScript` · `React.js` · `Full-Stack` · `Database`
+
+<a href="https://github.com/pratyush-dubey08/NSS-VIT-Website"><img src="https://img.shields.io/badge/GitHub-Repo-1F2937?style=flat-square&logo=github&logoColor=white" alt="NSS Repo"/></a>
+<a href="https://nssunitvit.vercel.app"><img src="https://img.shields.io/badge/Live-Website-DC2626?style=flat-square&logo=vercel&logoColor=white" alt="NSS Live"/></a>
+
 </td>
-<td width="50%" align="center" valign="top">
-  <a href="https://github.com/pratyush-dubey08/autostream-agent">
-    <img src="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/main/assets/autostream-banner.svg" width="100%" alt="AutoStream Agent"/>
-  </a>
-  <br/>
-  <strong>AutoStream Agent · AI Automation</strong>
-  <br/>
-  <sub>Python-powered intelligent agent pipeline for automated AI workflows.</sub>
-  <br/><br/>
-  <a href="https://github.com/pratyush-dubey08/autostream-agent"><img src="https://img.shields.io/badge/Repo-AutoStream-070B12?style=flat-square&logo=github&logoColor=FF3E6C" alt="AutoStream Repo"/></a>
+<td width="50%" valign="top">
+
+### 🌍 ICBCLT 2026 — Conference Website
+Contributed to a responsive international conference website for event information, paper submissions, registrations, and tracks.
+
+`React.js` · `TypeScript` · `JavaScript` · `HTML` · `CSS`
+
+<a href="https://github.com/pratyush-dubey08/icbclt26-main"><img src="https://img.shields.io/badge/GitHub-Repo-1F2937?style=flat-square&logo=github&logoColor=white" alt="ICBCLT Repo"/></a>
+<a href="https://icbclt26-main.vercel.app"><img src="https://img.shields.io/badge/Live-Website-DC2626?style=flat-square&logo=vercel&logoColor=white" alt="ICBCLT Live"/></a>
+
 </td>
 </tr>
 </table>
 
+<div align="center">
+
+**More on GitHub:** &nbsp;
+<a href="https://github.com/pratyush-dubey08/autostream-agent"><img src="https://img.shields.io/badge/autostream--agent-1F2937?style=flat-square&logo=github&logoColor=white" alt="autostream-agent"/></a>
+<a href="https://github.com/pratyush-dubey08/Task-Event-Ticket-Booking-System"><img src="https://img.shields.io/badge/Task--Event--Ticket--Booking--System-1F2937?style=flat-square&logo=github&logoColor=white" alt="Ticket Booking"/></a>
+<a href="https://github.com/pratyush-dubey08/nyp-website-2026"><img src="https://img.shields.io/badge/nyp--website--2026-1F2937?style=flat-square&logo=github&logoColor=white" alt="nyp-website-2026"/></a>
+
+</div>
+
 ---
 
-## 📊 Live Telemetry & GitHub Analytics
+## 📈 Live GitHub Analytics
 
 <div align="center">
 
 <a href="https://github.com/pratyush-dubey08">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=pratyush-dubey08&show_icons=true&bg_color=070B12&title_color=00FFA3&icon_color=FFB800&text_color=E2E8F0&border_color=1E293B&rank_icon=github" alt="GitHub statistics"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=pratyush-dubey08&show_icons=true&bg_color=161B22&title_color=FF4D6D&icon_color=FF4D6D&text_color=E6EDF3&border_color=DC2626&rank_icon=github" alt="GitHub statistics"/>
 </a>
 <a href="https://github.com/pratyush-dubey08">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs?username=pratyush-dubey08&layout=compact&bg_color=070B12&title_color=00FFA3&text_color=E2E8F0&border_color=1E293B" alt="Top languages"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs?username=pratyush-dubey08&layout=compact&bg_color=161B22&title_color=FF4D6D&text_color=E6EDF3&border_color=DC2626" alt="Top languages"/>
 </a>
 
 <br/><br/>
 
-<img height="175" src="https://streak-stats.demolab.com?user=pratyush-dubey08&background=070B12&border=1E293B&ring=00FFA3&fire=FFB800&currStreakLabel=00FFA3&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub contribution streak"/>
+<img height="175" src="https://streak-stats.demolab.com?user=pratyush-dubey08&background=161B22&border=DC2626&ring=FF4D6D&fire=FF4D6D&currStreakLabel=FF4D6D&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub contribution streak"/>
 <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pratyush-dubey08&theme=github_dark&utcOffset=5.5" alt="Coding productive time IST"/>
 
 <br/><br/>
 
 <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pratyush-dubey08&theme=github_dark" alt="GitHub contribution graph"/>
 
-<br/><br/>
-
-<img width="100%" src="https://github-trophies.vercel.app/?username=pratyush-dubey08&theme=matrix&no-frame=false&no-bg=true&margin-w=8&row=1" alt="GitHub trophies"/>
-
-</div>
-
----
-
-## 🐍 Matrix Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/pratyush-dubey08/pratyush-dubey08/output/snake.svg" width="100%" alt="Matrix animated contribution snake"/>
 </div>
 
 ---
@@ -186,22 +153,25 @@ I'm **Pratyush Dubey**, a Computer Science **(AI & ML)** undergrad at **VIT Bhop
 <td width="50%" valign="top">
 
 ### 💼 Experience & Leadership
-- **AI/ML & SWE Intern · MPOnline Limited** *(May – July 2026)*
-  Data preprocessing, TensorFlow/PyTorch, FastAPI/Flask APIs, SQL Server, AI agents & RAG workflows.
+- **AI/ML Intern · MPOnline Limited, Bhopal** *(May – July 2026)*
+  Data preprocessing, feature engineering, ML/DL with TensorFlow & PyTorch, and Flask/FastAPI integration.
+- **Software Engineering Intern · MPOnline Limited, Bhopal** *(May – July 2026)*
+  Python, SQL Server, OOP, database design, Git/GitHub, debugging & testing.
 - **Chairperson · IoT Club, VIT Bhopal**
-  Leading **30+ members** across tech, design, media & events.
+  Led a **30+ member team** across technical, design, social media, and event management teams.
 - **Volunteer · National Service Scheme (NSS)**
-  **50+ community drives** & **MP NSS State Leadership Camp 2026** (Chitrakoot).
+  **50+ community service activities** & **MP NSS State-Level Leadership Training Camp 2026** (Chitrakoot).
 
 </td>
 <td width="50%" valign="top">
 
-### 📜 Verified Credentials
-- **Applied Machine Learning in Python** — *Univ. of Michigan (Coursera)*
+### 📜 Certifications
+- **Applied Machine Learning in Python** — *University of Michigan (Coursera)*
 - **Google IT Support** — *Google (Coursera)*
 - **Data Analytics Virtual Experience** — *Deloitte*
 - **ServiceNow Virtual Internship Program**
-- **Cloud Computing & Intro to IoT** — *NPTEL*
+- **Cloud Computing** — *NPTEL*
+- **Introduction to IoT** — *NPTEL*
 
 </td>
 </tr>
@@ -209,21 +179,14 @@ I'm **Pratyush Dubey**, a Computer Science **(AI & ML)** undergrad at **VIT Bhop
 
 ---
 
-## 🌐 Connect & Explore
+## 🌐 Connect With Me
 
 <div align="center">
 
-<a href="mailto:pratyush.dubey89@gmail.com"><img src="https://img.shields.io/badge/Gmail-070B12?style=for-the-badge&logo=gmail&logoColor=00FFA3" alt="Gmail"/></a>
-<a href="https://linkedin.com/in/dubeypratyush"><img src="https://img.shields.io/badge/LinkedIn-070B12?style=for-the-badge&logo=linkedin&logoColor=00D4FF" alt="LinkedIn"/></a>
-<a href="https://github.com/pratyush-dubey08"><img src="https://img.shields.io/badge/GitHub-070B12?style=for-the-badge&logo=github&logoColor=FFB800" alt="GitHub"/></a>
-<a href="https://nssunitvit.vercel.app"><img src="https://img.shields.io/badge/NSS_Live-070B12?style=for-the-badge&logo=vercel&logoColor=00FFA3" alt="NSS Live"/></a>
-<a href="https://icbclt26-main.vercel.app"><img src="https://img.shields.io/badge/ICBCLT_Live-070B12?style=for-the-badge&logo=vercel&logoColor=00D4FF" alt="ICBCLT Live"/></a>
-<a href="https://github.com/pratyush-dubey08/Resume/blob/main/Resume.pdf"><img src="https://img.shields.io/badge/Resume_PDF-00FFA3?style=for-the-badge&logo=adobeacrobatreader&logoColor=070B12" alt="Resume"/></a>
-
-<!-- Optional: Uncomment with your usernames/UID
-<a href="https://leetcode.com/u/YOUR_USERNAME"><img src="https://img.shields.io/badge/LeetCode-070B12?style=for-the-badge&logo=leetcode&logoColor=FFB800" alt="LeetCode"/></a>
-<a href="https://www.kaggle.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/Kaggle-070B12?style=for-the-badge&logo=kaggle&logoColor=00D4FF" alt="Kaggle"/></a>
--->
+<a href="mailto:pratyush.dubey89@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+<a href="https://linkedin.com/in/dubeypratyush"><img src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/pratyush-dubey08"><img src="https://img.shields.io/badge/GitHub-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/pratyush-dubey08/Resume/blob/main/Resume.pdf"><img src="https://img.shields.io/badge/Resume-DC2626?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
 
 </div>
 
@@ -231,10 +194,10 @@ I'm **Pratyush Dubey**, a Computer Science **(AI & ML)** undergrad at **VIT Bhop
 
 <div align="center">
 
-*"First, secure the architecture. Then, ship at scale."*
+*"Code, learn, collaborate, and build things that matter."*
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00FFA3,50:00D4FF,100:FFB800&height=115&section=footer" width="100%" alt="Cyber-Emerald Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:991B1B,50:DC2626,100:F43F5E&height=110&section=footer" width="100%" alt="Pratyush Dubey Footer"/>
 
-⭐ **Star my repos if you like what I build!** · [Pratyush Dubey](https://github.com/pratyush-dubey08)
+⭐ **If you find my projects helpful, consider starring my repositories!**
 
 </div>
